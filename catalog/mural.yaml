@@ -19,17 +19,64 @@
 
 publicacoes:
   - id: "001"
-    titulo: "Uma política de fomento baseada em evidências"
-    url: https://cainanbaladez-bot.github.io/fomento-fsa/ensaio.html
+    titulo: "Avaliação dos critérios de seleção do FSA: o que funciona para que tipo de filme (2014–2023)"
+    url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/02-quem-escolhe-melhor/
     autoria: Cainan Baladez
-    data: Ago 2026
-    tags: [Política pública, FSA, Fomento, Bilheteria]
+    data: Dez 2026
+    tags: [Política pública, FSA, Editais]
+    serie: { nome: "Análise do fomento público baseada em evidências", url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/ }
+    repositorio: https://github.com/cainanbaladez-bot/fomento-publico-cinema
     descricao: >
-      Avaliação empírica do fomento ao cinema brasileiro: 985 obras financiadas entre
-      2014 e 2023, medidas por retorno doméstico e por circulação internacional. O que muda
-      no resultado quando o edital troca o critério de seleção, o elo que propõe e o
-      instrumento de financiamento, e o que o dado não permite afirmar.
+      Bilheteria ou festival, distribuidora ou produtora, nota automática ou leitura de roteiro. Testei os modelos de seleção que o FSA usou em dez anos para saber o que funciona, e para quê.
     datasets:
-      - { slug: ancine-fsa-projetos, rotulo: "ANCINE · Projetos FSA" }
-      - { slug: ancine-bilheteria-consolidada, rotulo: "ANCINE · Bilheteria Consolidada" }
-      - { slug: lumiere-cinemas-europa, rotulo: "Lumière · Europa" }
+      - ancine-fsa-projetos
+      - ancine-bilheteria-consolidada
+      - lumiere-cinemas-europa
+
+  - id: "002"
+    titulo: "Quem financia o risco e quem fica com o lucro do cinema nacional? (2014–2023)"
+    url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/03-quem-financia-o-risco/
+    autoria: Cainan Baladez
+    data: Dez 2026
+    tags: [Política pública, FSA, Renúncia fiscal]
+    serie: { nome: "Análise do fomento público baseada em evidências", url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/ }
+    repositorio: https://github.com/cainanbaladez-bot/fomento-publico-cinema
+    descricao: >
+      O FSA e a renúncia fiscal financiam o mesmo cinema com lógicas opostas. Um corre o risco de descobrir o que funciona. O outro financia a continuação do que já deu certo e fica com a renda.
+    datasets:
+      - ancine-fsa-projetos
+      - ancine-bilheteria-consolidada
+      - ancine-obras-fomento-indireto
+      - ancine-captacao-por-projeto-investidor
+
+  - id: "003"
+    titulo: "Sustentabilidade das produtoras e capacidade de financiamento do FSA (2014–2023)"
+    url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/05-sustentabilidade-das-produtoras/
+    autoria: Cainan Baladez
+    data: Dez 2026
+    tags: [Política pública, FSA, Produtoras]
+    serie: { nome: "Análise do fomento público baseada em evidências", url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/ }
+    repositorio: https://github.com/cainanbaladez-bot/fomento-publico-cinema
+    descricao: >
+      O setor reclama que o fomento é concentrado em poucas empresas, e é verdade. Os dados mostram que ele também é disperso em centenas de empresas com valores muito baixos, e isso também é verdade. Este texto discute como alocar esse dinheiro para que as produtoras consigam existir, quantas cabem no FSA e um caminho para que elas cresçam.
+    datasets:
+      - ancine-fsa-projetos
+      - ancine-grupos-economicos
+      - ancine-agentes-economicos
+      - ancine-bilheteria-consolidada
+
+  - id: "004"
+    titulo: "O que a política afirmativa mudou no cinema, e até onde ela chega?"
+    url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/06-raca-no-audiovisual/
+    autoria: Cainan Baladez
+    data: Dez 2026
+    tags: [Política pública, Raça, Emprego]
+    serie: { nome: "Análise do fomento público baseada em evidências", url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/ }
+    repositorio: https://github.com/cainanbaladez-bot/fomento-publico-cinema
+    descricao: >
+      A política afirmativa nos editais do FSA aumentou a presença de pessoas negras na direção dos projetos contratados. Fora do edital, no emprego do setor, a distância para o resto da economia não diminuiu em quinze anos. Este texto mostra as duas coisas e o que dá para fazer com elas.
+    datasets:
+      - br-rais-audiovisual-raca
+      - ibge-pnadc-audiovisual-raca
+      - ancine-sad-projetos
+      - ancine-fsa-projetos
