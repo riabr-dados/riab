@@ -16,20 +16,21 @@ export function getMural() {
   const ids = new Set();
   return publicacoes
     .map((p) => {
-      for (const campo of OBRIGATORIOS) {
+      const restrito = p.acesso === "restrito";   // trabalho sem link público: o autor manda o endereço a quem quiser
+      for (const campo of OBRIGATORIOS.filter((c) => !(restrito && c === "url"))) {
         if (p[campo] === undefined || p[campo] === "") throw new Error(`mural.yaml: item ${p.id ?? "?"} sem o campo "${campo}"`);
       }
       const id = String(p.id).padStart(3, "0");
       if (ids.has(id)) throw new Error(`mural.yaml: id ${id} repetido`);
       ids.add(id);
-      if (!/^https?:\/\//.test(p.url)) throw new Error(`mural.yaml: item ${id} com url que não é http(s)`);
+      if (!restrito && !/^https?:\/\//.test(p.url)) throw new Error(`mural.yaml: item ${id} com url que não é http(s)`);
       const datasets = p.datasets.map((d) => {
         const slug = typeof d === "string" ? d : d.slug;
         const ds = getDataset(slug);
         if (!ds) throw new Error(`mural.yaml: item ${id} cita o dataset "${slug}", que não está no catálogo`);
         return { slug, rotulo: (typeof d === "object" && d.rotulo) || ds.title };
       });
-      return { ...p, id, datasets, tags: p.tags ?? [] };
+      return { ...p, id, datasets, tags: p.tags ?? [], restrito };
     })
     .sort((a, b) => a.id.localeCompare(b.id));
 }

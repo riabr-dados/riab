@@ -29,9 +29,11 @@ const base = import.meta.env.BASE_URL;
               <span class="mural-card__tag">{p.tags.join(" · ")}</span>
             </div>
             {p.serie && (
-              <a class="mural-card__serie" href={p.serie.url} target="_blank" rel="noopener">{p.serie.nome}</a>
+              p.serie.url && !p.restrito
+                ? <a class="mural-card__serie" href={p.serie.url} target="_blank" rel="noopener">{p.serie.nome}</a>
+                : <span class="mural-card__serie">{p.serie.nome}</span>
             )}
-            <h2 class="mural-card__title"><a href={p.url} target="_blank" rel="noopener">{p.titulo}</a></h2>
+            <h2 class="mural-card__title">{p.restrito ? p.titulo : <a href={p.url} target="_blank" rel="noopener">{p.titulo}</a>}</h2>
             <p class="mural-card__desc">{p.descricao}</p>
             <div class="mural-card__datasets">
               {p.datasets.map((d) => (
@@ -42,10 +44,12 @@ const base = import.meta.env.BASE_URL;
               <div class="mural-card__author-block">
                 <span class="mural-card__author">{p.autoria}</span>
                 <span class="mural-card__date">
-                  {p.data}{p.repositorio && <> · <a href={p.repositorio} target="_blank" rel="noopener">dados e código</a></>}
+                  {p.data}{p.repositorio && !p.restrito && <> · <a href={p.repositorio} target="_blank" rel="noopener">dados e código</a></>}
                 </span>
               </div>
-              <a class="mural-card__cta" href={p.url} target="_blank" rel="noopener">Ver análise ↗</a>
+              {p.restrito
+                ? <span class="mural-card__cta mural-card__cta--off">Acesso pelo autor</span>
+                : <a class="mural-card__cta" href={p.url} target="_blank" rel="noopener">Ver análise ↗</a>}
             </div>
           </article>
         ))}
@@ -249,4 +253,5 @@ const base = import.meta.env.BASE_URL;
   color: var(--muted);
   line-height: 1.65;
 }
+.mural-card__cta--off { color: var(--dim); cursor: default; }
 </style>

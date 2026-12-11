@@ -49,3 +49,5 @@ npm run build
 
 Um trabalho com vários estudos pode ter um item por estudo, todos com o mesmo
 `serie: { nome, url }` apontando para a página que reúne a série.
+
+Se o trabalho não deve ter link público, use `acesso: restrito` no lugar de `url`. O cartão aparece no Mural sem nenhum link, e quem assina manda o endereço a quem quiser ler.

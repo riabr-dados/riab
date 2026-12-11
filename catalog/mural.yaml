@@ -16,16 +16,17 @@
 #               Para trocar o rótulo do selo: { slug: ..., rotulo: ... }
 #   repositorio (opcional) endereço do código e dos dados do trabalho
 #   serie       (opcional) { nome, url } quando o trabalho faz parte de uma série
+#   acesso      (opcional) "restrito": o cartão aparece sem nenhum link e sem url.
+#               O autor manda o endereço a quem quiser ler.
 
 publicacoes:
   - id: "001"
     titulo: "Avaliação dos critérios de seleção do FSA: o que funciona para que tipo de filme (2014–2023)"
-    url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/02-quem-escolhe-melhor/
+    acesso: restrito
     autoria: Cainan Baladez
     data: Dez 2026
     tags: [Política pública, FSA, Editais]
-    serie: { nome: "Análise do fomento público baseada em evidências", url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/ }
-    repositorio: https://github.com/cainanbaladez-bot/fomento-publico-cinema
+    serie: { nome: "Análise do fomento público baseada em evidências" }
     descricao: >
       Bilheteria ou festival, distribuidora ou produtora, nota automática ou leitura de roteiro. Testei os modelos de seleção que o FSA usou em dez anos para saber o que funciona, e para quê.
     datasets:
@@ -35,12 +36,11 @@ publicacoes:
 
   - id: "002"
     titulo: "Quem financia o risco e quem fica com o lucro do cinema nacional? (2014–2023)"
-    url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/03-quem-financia-o-risco/
+    acesso: restrito
     autoria: Cainan Baladez
     data: Dez 2026
     tags: [Política pública, FSA, Renúncia fiscal]
-    serie: { nome: "Análise do fomento público baseada em evidências", url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/ }
-    repositorio: https://github.com/cainanbaladez-bot/fomento-publico-cinema
+    serie: { nome: "Análise do fomento público baseada em evidências" }
     descricao: >
       O FSA e a renúncia fiscal financiam o mesmo cinema com lógicas opostas. Um corre o risco de descobrir o que funciona. O outro financia a continuação do que já deu certo e fica com a renda.
     datasets:
@@ -51,12 +51,11 @@ publicacoes:
 
   - id: "003"
     titulo: "Sustentabilidade das produtoras e capacidade de financiamento do FSA (2014–2023)"
-    url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/05-sustentabilidade-das-produtoras/
+    acesso: restrito
     autoria: Cainan Baladez
     data: Dez 2026
     tags: [Política pública, FSA, Produtoras]
-    serie: { nome: "Análise do fomento público baseada em evidências", url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/ }
-    repositorio: https://github.com/cainanbaladez-bot/fomento-publico-cinema
+    serie: { nome: "Análise do fomento público baseada em evidências" }
     descricao: >
       O setor reclama que o fomento é concentrado em poucas empresas, e é verdade. Os dados mostram que ele também é disperso em centenas de empresas com valores muito baixos, e isso também é verdade. Este texto discute como alocar esse dinheiro para que as produtoras consigam existir, quantas cabem no FSA e um caminho para que elas cresçam.
     datasets:
@@ -67,12 +66,11 @@ publicacoes:
 
   - id: "004"
     titulo: "O que a política afirmativa mudou no cinema, e até onde ela chega?"
-    url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/06-raca-no-audiovisual/
+    acesso: restrito
     autoria: Cainan Baladez
     data: Dez 2026
     tags: [Política pública, Raça, Emprego]
-    serie: { nome: "Análise do fomento público baseada em evidências", url: https://cainanbaladez-bot.github.io/fomento-publico-cinema/ }
-    repositorio: https://github.com/cainanbaladez-bot/fomento-publico-cinema
+    serie: { nome: "Análise do fomento público baseada em evidências" }
     descricao: >
       A política afirmativa nos editais do FSA aumentou a presença de pessoas negras na direção dos projetos contratados. Fora do edital, no emprego do setor, a distância para o resto da economia não diminuiu em quinze anos. Este texto mostra as duas coisas e o que dá para fazer com elas.
     datasets:
